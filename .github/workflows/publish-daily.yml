@@ -1,0 +1,35 @@
+# Every morning: put the next day's finished pages on "cloudflare", the branch that financetap.app shows.
+# The branch "upcoming" holds one commit for each coming day, on top of the live site.
+# This file lives on "main", because GitHub only runs timed jobs from there.
+name: Publish the next article
+on:
+  schedule:
+    - cron: '0 3 * * *'    # 09:00 in Dhaka
+    - cron: '23 5 * * *'   # a second try, in case GitHub skipped the first
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-daily.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: upcoming
+          fetch-depth: 0
+      - name: Check that the job may update the site
+        run: git push --dry-run origin origin/cloudflare:refs/heads/cloudflare-write-check
+      - name: Put today's pages online
+        run: |
+          today=$(TZ=Asia/Dhaka date +%F)
+          next=""
+          while read -r sha date; do
+            if [[ ! "$date" > "$today" ]]; then next=$sha; day=$date; fi
+          done < <(git log --reverse --format='%H %s' origin/cloudflare..upcoming | sed -nE 's/^([0-9a-f]{40}) Site for ([0-9]{4}-[0-9]{2}-[0-9]{2}).*/\1 \2/p')
+          if [ -z "$next" ]; then echo "Nothing new for $today."; exit 0; fi
+          git push origin "$next:refs/heads/cloudflare"
+          echo "Published the site for $day."

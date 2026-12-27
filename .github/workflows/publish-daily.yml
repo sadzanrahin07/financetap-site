@@ -42,4 +42,16 @@ jobs:
           fi
           if [ -z "$next" ]; then echo "Nothing new for $today. Waiting pages: $found"; exit 0; fi
           git push origin "$next:refs/heads/cloudflare"
+          echo "PUBLISHED=$next" >> "$GITHUB_ENV"
           echo "Published the site for $day."
+      # Bing and the other IndexNow search engines: here are the pages to read. A failure here never stops the article.
+      - name: Tell Bing about the pages (IndexNow)
+        if: env.PUBLISHED != '' || github.event_name != 'schedule'
+        continue-on-error: true
+        run: |
+          sleep 180   # Cloudflare needs a moment to put the new pages online
+          git fetch -q origin cloudflare
+          git show FETCH_HEAD:sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' \
+            | jq -R . | jq -s '{host: "financetap.app", key: "a9233b17702b4726fd9b61bd0d5819f9", keyLocation: "https://financetap.app/a9233b17702b4726fd9b61bd0d5819f9.txt", urlList: .}' > /tmp/indexnow.json
+          jq '.urlList | length' /tmp/indexnow.json
+          curl -sS --fail-with-body -w 'IndexNow answer %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data @/tmp/indexnow.json https://api.indexnow.org/indexnow

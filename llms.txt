@@ -37,11 +37,14 @@
 - [Financial Health Quiz: 2-Minute Check](https://financetap.app/features/financial-health-check/): A financial health quiz in the FinanceTap app. Answer a few questions about bills, savings and debt and get one next step.
 
 ## Free tools and templates
-- [Free Money Tools](https://financetap.app/tools/): Free money tools from FinanceTap: budget, rent receipt and rent ledger templates, a 50/30/20 calculator and a rental spreadsheet.
+- [Free Money Tools](https://financetap.app/tools/): Free money tools: budget and rent templates, a late rent notice, and DoorDash tax, grocery budget and 50/30/20 calculators.
 - [50 30 20 Rule Calculator (Free)](https://financetap.app/tools/50-30-20-calculator/): Free 50 30 20 rule calculator. Enter your after-tax income and bills to see Needs, Wants, Savings and what you can spend each day.
 - [Rent Receipt Template: Word, PDF and Online](https://financetap.app/tools/rent-receipt-generator/): Free rent receipt template in Word or blank PDF, with a filled-in sample and an online generator you save as a PDF. No sign-up needed.
 - [Budget Planner PDF and Spreadsheet (Free)](https://financetap.app/tools/budget-planner-template/): A budget planner PDF you can print, plus a spreadsheet that adds up by itself: a free personal budget planner template. No sign-up.
 - [Free Rent Ledger Template in XLSX and PDF](https://financetap.app/tools/rent-ledger-template/): Free rent ledger template in XLSX and PDF. Record rent due, payments and the balance for each tenant, in Excel, Google Sheets or on paper.
+- [DoorDash Tax Calculator for 2026 (Free)](https://financetap.app/tools/doordash-tax-calculator/): Free DoorDash tax calculator for 2026. Type your pay, tips and miles to see the federal tax and how much to set aside from each payout.
+- [Grocery Budget Calculator for Any Household](https://financetap.app/tools/grocery-budget-calculator/): Grocery budget calculator with USDA November 2026 food costs. Add who you feed and see a weekly and monthly budget at four levels.
+- [Late Rent Notice Template: Free PDF and Word](https://financetap.app/tools/late-rent-notice-template/): Free late rent notice template in PDF and Word. Print it blank, or fill in a late rent letter online and save it as a PDF. No sign-up.
 
 ## Articles
 - [Money Articles](https://financetap.app/articles/): Money articles for freelancers, landlords and people with irregular income. Real examples, message templates and a free spreadsheet.
@@ -55,7 +58,7 @@
 - [How to Keep Track of Bills (Free Checklist)](https://financetap.app/articles/how-to-keep-track-of-bills/): How to keep track of bills with one list, a payday plan and a weekly check. Includes a copy-ready checklist and what to do when two bills land together.
 - [What Is the $27.40 Rule? How It Really Works](https://financetap.app/articles/what-is-the-27-40-rule/): The $27.40 rule means saving $27.40 a day to reach $10,000 in a year. See the sums, who it suits and smaller daily amounts that still add up.
 - [50 30 20 Savings Rule: Is It Realistic?](https://financetap.app/articles/is-the-50-30-20-rule-realistic/): Is the 50 30 20 savings rule realistic when rent takes half your pay? Do a two-minute test, see real pay examples and pick a split that fits.
-- [Grocery Budget for a Family of 4 (2026)](https://financetap.app/articles/how-much-should-i-spend-on-groceries/): A grocery budget for a family of 4 is about $237 to $321 a week in USDA October 2026 plans. See 1 and 2 people too, then set your own.
+- [Grocery Budget for a Family of 4 (2026)](https://financetap.app/articles/how-much-should-i-spend-on-groceries/): A grocery budget for a family of 4 is about $237 to $323 a week in USDA November 2026 plans. See 1 and 2 people too, then set your own.
 - [How Much Should I Set Aside for Taxes on a 1099?](https://financetap.app/articles/how-much-to-set-aside-for-taxes-self-employed/): How much should I set aside for taxes on 1099 income? See 2026 US examples from $10,000 to $80,000 of profit and pick your own share.
 - [How to Ask for Payment From a Client: 12 Messages](https://financetap.app/articles/how-to-ask-for-payment-politely/): How to ask for payment from a client by message or email. Copy 12 short messages for part payments, late invoices and people who go quiet.
 - [Free Rent Payment Tracker Spreadsheet](https://financetap.app/articles/how-to-keep-track-of-rent-payments/): A free rent payment tracker spreadsheet for 1 to 10 units: download it, log each payment with its date, and handle part payments and cash.

@@ -1,0 +1,1 @@
+function e(e){let t=e.match(/^([^\d.]*)([\d,]*\.?\d*)(.*)$/);if(!t||!t[2])return e||`0.00`;let n=Number(t[2].replace(/,/g,``));return t[1]+n.toLocaleString(`en-US`,{minimumFractionDigits:2,maximumFractionDigits:2})+t[3]}export{e as t};

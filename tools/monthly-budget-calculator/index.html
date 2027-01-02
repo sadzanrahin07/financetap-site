@@ -28,11 +28,15 @@
         function go() {
           if (started) return
           started = true;
-          ["/financetap-site/assets/MonthlyBudget-CiI_EVW8.js","/financetap-site/assets/Hero-TQtG2bv6.js","/financetap-site/assets/Hero-Cw4tYeg3.js","/financetap-site/assets/seo-DppUNhsa.js","/financetap-site/assets/Stores-BDtoALTi.js","/financetap-site/assets/tiles-CdNXiYUA.js","/financetap-site/assets/Download-DJYwkbgn.js","/financetap-site/assets/More-VvHeBv_0.js","/financetap-site/assets/Estimators-RR_Z9R8F.js","/financetap-site/assets/pay-DUCIMkbB.js","/financetap-site/assets/PlanCalcs-C24Nl1qZ.js","/financetap-site/assets/Questions-B228Nl_y.js","/financetap-site/assets/Read-BjE5bOP-.js","/financetap-site/assets/guide-w9blmtIl.js","/financetap-site/assets/Steps-De2vEBjY.js","/financetap-site/assets/more-DVB6k4Nc.js"].forEach(function (f) { var l = document.createElement('link'); l.rel = 'modulepreload'; l.crossOrigin = ''; l.href = f; document.head.append(l) })
-          var s = document.createElement('script'); s.type = 'module'; s.crossOrigin = ''; s.src = "/financetap-site/assets/index-FH-uPszT.js"; document.head.append(s)
+          ["/financetap-site/assets/MonthlyBudget-Bvo28OL7.js","/financetap-site/assets/Hero-CJ2hx19r.js","/financetap-site/assets/Hero-BTR80S2M.js","/financetap-site/assets/seo-P6NTcfHV.js","/financetap-site/assets/Stores-BaUmX90Z.js","/financetap-site/assets/tiles-CzNgHc_7.js","/financetap-site/assets/Download-DmPqsz7d.js","/financetap-site/assets/More-hjDCK0It.js","/financetap-site/assets/Estimators-C4T8EFgC.js","/financetap-site/assets/PlanCalcs-BsJRcqp0.js","/financetap-site/assets/Questions-BQ-AmFJe.js","/financetap-site/assets/Read-CYqWoSWB.js","/financetap-site/assets/guide-BomRI3XG.js","/financetap-site/assets/Steps-B9MIT0uM.js"].forEach(function (f) { var l = document.createElement('link'); l.rel = 'modulepreload'; l.crossOrigin = ''; l.href = f; document.head.append(l) })
+          var s = document.createElement('script'); s.type = 'module'; s.crossOrigin = ''; s.src = "/financetap-site/assets/index-8W3Mg6ZI.js"; document.head.append(s)
         }
         if (document.hidden) go()
-        else { requestAnimationFrame(function () { setTimeout(go) }); setTimeout(go, 1500) }
+        else {
+          addEventListener('load', function () { setTimeout(go, 600) });
+          ['pointerdown', 'pointermove', 'keydown', 'scroll'].forEach(function (e) { addEventListener(e, go, { once: true, passive: true }) });
+          setTimeout(go, 3000)
+        }
       })()
     </script>
     <meta name="theme-color" content="#FFFFFF" />

@@ -28,11 +28,15 @@
         function go() {
           if (started) return
           started = true;
-          ["/financetap-site/assets/Guide-9mGSMUra.js","/financetap-site/assets/Download-DJYwkbgn.js","/financetap-site/assets/seo-DppUNhsa.js","/financetap-site/assets/Stores-BDtoALTi.js","/financetap-site/assets/More-VvHeBv_0.js","/financetap-site/assets/tiles-CdNXiYUA.js","/financetap-site/assets/Reading-DnDW6fQv.js","/financetap-site/assets/features-DOTa_rw4.js","/financetap-site/assets/expense-tracker-app-Bb6MswaK.js"].forEach(function (f) { var l = document.createElement('link'); l.rel = 'modulepreload'; l.crossOrigin = ''; l.href = f; document.head.append(l) })
-          var s = document.createElement('script'); s.type = 'module'; s.crossOrigin = ''; s.src = "/financetap-site/assets/index-FH-uPszT.js"; document.head.append(s)
+          ["/financetap-site/assets/Guide-CGm-IXOV.js","/financetap-site/assets/Download-DmPqsz7d.js","/financetap-site/assets/seo-P6NTcfHV.js","/financetap-site/assets/Stores-BaUmX90Z.js","/financetap-site/assets/More-hjDCK0It.js","/financetap-site/assets/tiles-CzNgHc_7.js","/financetap-site/assets/Reading-DHE98k7O.js","/financetap-site/assets/expense-tracker-app-B4NE9JWg.js"].forEach(function (f) { var l = document.createElement('link'); l.rel = 'modulepreload'; l.crossOrigin = ''; l.href = f; document.head.append(l) })
+          var s = document.createElement('script'); s.type = 'module'; s.crossOrigin = ''; s.src = "/financetap-site/assets/index-8W3Mg6ZI.js"; document.head.append(s)
         }
         if (document.hidden) go()
-        else { requestAnimationFrame(function () { setTimeout(go) }); setTimeout(go, 1500) }
+        else {
+          addEventListener('load', function () { setTimeout(go, 600) });
+          ['pointerdown', 'pointermove', 'keydown', 'scroll'].forEach(function (e) { addEventListener(e, go, { once: true, passive: true }) });
+          setTimeout(go, 3000)
+        }
       })()
     </script>
     <meta name="theme-color" content="#FFFFFF" />

@@ -94,6 +94,7 @@
 - [Rent Payment Receipt: How to Write One (Free Form)](https://financetap.app/articles/how-to-write-a-rent-payment-receipt/): How to write a rent payment receipt: what it must show, a filled-in example, part payments, cash rent and the states where a receipt is the law.
 - [What Is a Rental Ledger? A Guide for Tenants](https://financetap.app/articles/what-is-a-rental-ledger/): What is a rental ledger? See what each line means with a worked example, how to ask your landlord for a copy, and how to fix a mistake in it.
 - [1099 Tax Rate for 2026 and 2027, With Examples](https://financetap.app/articles/1099-tax-rate/): The 1099 tax rate is 15.3% self-employment tax plus income tax at your bracket, both on profit. See real totals for 2026 and 2027, and deductions.
+- [How to Create an Invoice: Format and Example](https://financetap.app/articles/how-to-create-an-invoice/): How to create an invoice step by step: the invoice format, a filled-in example, payment terms, and how to make one in Word, Excel or on a phone.
 - [Landlord App for Small Landlords](https://financetap.app/articles/budget-app-for-landlords/): How to choose a landlord app for 1 to 10 units: rent, payment history, tenant messages, repairs and your own budget, with a worked example.
 - [Rental Property Expense Tracker: How to Set It Up](https://financetap.app/articles/how-to-track-rental-income-and-expenses/): How to set up a rental property expense tracker: units, rent, expense categories and what you kept, in about 15 minutes a month.
 - [Rent Reminder Message to Tenant: Samples](https://financetap.app/articles/rent-reminder-message-to-tenant/): Copy a polite rent reminder message to tenant for WhatsApp, text or email: before the due date, on the day, and when it is late.
@@ -126,6 +127,7 @@
 - [How to Separate Business and Personal Finances](https://financetap.app/articles/how-to-separate-business-and-personal-finances/): How to separate business and personal finances in one weekend: accounts, cards, shared bills and what to do when you mix them by mistake.
 - [How to Track Freelance Income (Free Template)](https://financetap.app/articles/how-to-track-freelance-income/): How to track freelance income with eight columns you can copy, the formulas and an example that shows what a $500 job really pays you.
 - [How to Budget Using Bank Statements: 30 Minutes](https://financetap.app/articles/how-to-budget-using-bank-statements/): How to budget using bank statements: download three months, sort them with four colors, find hidden bills and turn the result into a plan.
+- [52 Week Money Challenge: Chart and 3 Versions](https://financetap.app/articles/52-week-money-challenge/): The 52 week money challenge saves $1,378 in a year. See the chart by quarter, a version for every other payday and one that starts big.
 
 ## Best apps, by job and by country
 - [Best Money Apps by Job and Country](https://financetap.app/best-apps/): The best money apps in 2027, compared ten at a time: budget, expense, bill, debt, freelance and landlord apps, with local picks for ten countries.

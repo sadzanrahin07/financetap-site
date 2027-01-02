@@ -28,11 +28,15 @@
         function go() {
           if (started) return
           started = true;
-          ["/assets/Guide-yLuCO8zM.js","/assets/Download-DwYt6BH_.js","/assets/seo-CVskHbYv.js","/assets/Stores-C9P-gdYH.js","/assets/More-CJuPwlfT.js","/assets/tiles-oP2hDoBe.js","/assets/Reading-23a7AtOC.js","/assets/features-C4j94-uW.js","/assets/mint-alternatives-CP5odLRv.js"].forEach(function (f) { var l = document.createElement('link'); l.rel = 'modulepreload'; l.crossOrigin = ''; l.href = f; document.head.append(l) })
-          var s = document.createElement('script'); s.type = 'module'; s.crossOrigin = ''; s.src = "/assets/index-CKUfmgeH.js"; document.head.append(s)
+          ["/assets/Guide-C7ObB93W.js","/assets/Download-DbmsJ0FW.js","/assets/seo-C1bWdvC0.js","/assets/Stores-CtuTnGae.js","/assets/More-C5LAYh8b.js","/assets/tiles-D6ONSNaA.js","/assets/Reading-DMXHIc1H.js","/assets/mint-alternatives-D6XpyiW0.js"].forEach(function (f) { var l = document.createElement('link'); l.rel = 'modulepreload'; l.crossOrigin = ''; l.href = f; document.head.append(l) })
+          var s = document.createElement('script'); s.type = 'module'; s.crossOrigin = ''; s.src = "/assets/index-1ggZwEcQ.js"; document.head.append(s)
         }
         if (document.hidden) go()
-        else { requestAnimationFrame(function () { setTimeout(go) }); setTimeout(go, 1500) }
+        else {
+          addEventListener('load', function () { setTimeout(go, 600) });
+          ['pointerdown', 'pointermove', 'keydown', 'scroll'].forEach(function (e) { addEventListener(e, go, { once: true, passive: true }) });
+          setTimeout(go, 3000)
+        }
       })()
     </script>
     <meta name="theme-color" content="#FFFFFF" />

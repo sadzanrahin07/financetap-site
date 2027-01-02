@@ -124,7 +124,7 @@
 - [How to Budget Using Bank Statements: 30 Minutes](https://financetap.app/articles/how-to-budget-using-bank-statements/): How to budget using bank statements: download three months, sort them with four colors, find hidden bills and turn the result into a plan.
 
 ## Best apps, by job and by country
-- [Best Money Apps by Job and Country](https://financetap.app/best-apps/): The best money apps in 2027, compared ten at a time: budget, expense, bill, debt, freelance and landlord apps, with local picks for ten countries.
+- [Best Money Apps by Job and Country](https://financetap.app/best-apps/): The best money apps in 2027, compared ten at a time: budget, expense, bill, debt, freelance and landlord apps, with local picks for 18 countries.
 - [Best App for Freelancers: Top 10 Money Apps 2027](https://financetap.app/best-apps/app-for-freelancers/): The best app for freelancers depends on the job: invoices, books, hours or your own budget. Ten compared with January 2027 prices and free plans.
 - [Top 10 Rent Management Apps for Landlords in 2027](https://financetap.app/best-apps/app-for-landlords/): Ten rent management apps compared for small landlords in 2027: what they cost, which collect rent online, and which are free for a few units.
 - [Meilleure application de gestion de budget 2027](https://financetap.app/best-apps/application-gestion-budget/): Quelle application de gestion de budget choisir en 2027 ? 10 applis comparées pour la France : avec ou sans banque, gratuites ou payantes, prix en euros.
@@ -142,3 +142,11 @@
 - [Top 10: Best Expense Tracker App in 2027](https://financetap.app/best-apps/expense-tracker-app/): The best expense tracker app is the one you log in every day. Ten compared for 2027: by hand, by bank link, by receipt, for work and for groups.
 - [Beste Haushaltsbuch App 2027: 10 im Vergleich](https://financetap.app/best-apps/haushaltsbuch-app/): Welche Haushaltsbuch App passt zu dir? 10 Apps für Deutschland im Vergleich: mit und ohne Kontoanbindung, kostenlos oder mit Abo, Preise für 2027.
 - [Top 10: Best Money Management App in 2027](https://financetap.app/best-apps/money-management-app/): The best money management app shows pay, bills, savings and debt in one place. Ten personal finance trackers compared, with January 2027 prices.
+- [家計簿アプリおすすめ10選【2027年】無料と有料を比較](https://financetap.app/best-apps/kakeibo-app/): 家計簿アプリのおすすめ10個を2027年の料金で比較。無料で使える範囲、銀行連携のあり・なし、夫婦での共有、レシート読み取り、それぞれの弱点もまとめました。
+- [가계부 어플 추천 10가지 2027 (무료, 유료 비교)](https://financetap.app/best-apps/budget-app-korea/): 가계부 어플 추천 10가지를 2027년 가격으로 비교했습니다. 자동 연동과 수기, 무료 범위, 부부 공유, 단점을 한눈에 확인하세요.
+- [記帳App推薦 2027：台灣、香港 10 款比較](https://financetap.app/best-apps/budget-app-taiwan-hong-kong/): 2027 記帳App推薦：比較台灣與香港 10 款記帳App 的價格、免費功能、發票匯入、銀行連結與缺點，幫你找到會一直用下去的那一款。
+- [App per gestire le spese: le 10 migliori del 2027](https://financetap.app/best-apps/app-gestione-spese/): Quale app per gestire le spese scegliere nel 2027? Dieci app a confronto: gratis o a pagamento, con o senza banca, per famiglie e coinquilini, prezzi in euro.
+- [App para controlar gastos: las 10 mejores de 2027](https://financetap.app/best-apps/app-control-de-gastos/): ¿Qué app para controlar gastos elegir en 2027? Comparamos diez en España: gratis o de pago, con o sin banco, para compartir gastos, y sus precios en euros.
+- [App de finanzas personales: las 10 mejores en México](https://financetap.app/best-apps/app-finanzas-personales-mexico/): ¿Cuál app de finanzas personales usar en México en 2027? Comparamos diez con precios en pesos, versiones gratis, conexión al banco y lo que le falta a cada una.
+- [10 melhores aplicativos de controle financeiro 2027](https://financetap.app/best-apps/aplicativo-controle-financeiro/): Compare 10 aplicativos de controle financeiro no Brasil em 2027: grátis ou pagos, com Open Finance ou manual, preços em reais e o ponto fraco de cada um.
+- [Huishoudboekje app: de 10 beste van 2027](https://financetap.app/best-apps/huishoudboekje-app/): Welke huishoudboekje app past bij jou in 2027? Tien apps vergeleken: gratis of betaald, met of zonder bankrekening, samen gebruiken en de prijzen in euro’s.
